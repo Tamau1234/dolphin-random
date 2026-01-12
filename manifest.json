@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Random Image Spawner",
+  "name": "Dolphin Image Spawner",
   "version": "1.0",
-  "description": "Spawn images randomly on web pages with effects.",
+  "description": "Spawn dolphin images randomly on web pages with effects.",
   "permissions": ["activeTab", "scripting"],
   "content_scripts": [
     {
